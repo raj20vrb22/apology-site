@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry, My Love</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f9f9f9;
+            color: #333;
+            padding: 50px;
+        }
+        h1 { color: #e74c3c; }
+        p { font-size: 18px; line-height: 1.6; }
+        img { max-width: 300px; border-radius: 10px; }
+    </style>
+</head>
+<body>
+    <h1>I'm So Sorry</h1>
+    <p>Dear [Her Name],</p>
+    <p>I messed up, and I feel terrible about [briefly explain what happened]. You mean the world to me, and I promise to [how you'll make it better]. Please forgive me—I love you more than words can say.</p>
+    <p>With all my heart,<br>[Your Name]</p>
+    <img src="https://example.com/your-photo.jpg" alt="A photo of us"> <!-- Replace with your image URL -->
+</body>
+</html>
